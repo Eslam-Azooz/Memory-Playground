@@ -22,11 +22,11 @@ namespace Memory_Playground
     }
     internal class Program
     {
-        public static void swapvalue  (int x ,int y)
+        public static void swapvalue  (int x ,int z)
         {
             int temp = x;
-            x = y;
-            y = temp;
+            x = z;
+            z = temp;
             Console.WriteLine($"x value swap in function is {x} , y value swap in function {y}");
         }
         public static void swapref(ref int x, ref int y)
